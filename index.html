@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Xiang ZHANG (earth4Earth)" />
+  <title>Brick Slip Collection — one sample at a time</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.js",
+      "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <nav id="nav">
+    <a class="brand" href="#top">Brick Slip Collection</a>
+    <span class="navr">
+      <a class="navlink" href="#index-sec">Index</a>
+      <a class="navlink" href="#overview-sec">Overview</a>
+      <a class="navlink" href="#about-sec">About</a>
+      <span class="counter"><b id="c-now">01</b> / <span id="c-total">18</span></span>
+    </span>
+  </nav>
+
+  <!-- ============ HERO · the monolith stage (100vh) ============ -->
+  <section id="top" class="hero">
+    <canvas id="scene"></canvas>
+
+    <span class="edge l">Sleek front · rustic back — drag to turn</span>
+    <span class="edge r">215 × 65 × 20 mm · scale 1:1</span>
+
+    <div id="dots" aria-label="Samples"></div>
+    <button class="arrow prev" id="btn-prev" aria-label="Previous sample">←</button>
+    <button class="arrow next" id="btn-next" aria-label="Next sample">→</button>
+
+    <div id="cap">
+      <div class="cap-name" id="cap-name">—</div>
+      <div class="cap-links">
+        <button data-view="front">Front</button><i>·</i>
+        <button data-view="back">Back</button><i>·</i>
+        <button data-view="iso">3/4</button><i>·</i>
+        <button id="btn-state">Wet ⇄ Dry</button>
+      </div>
+      <div class="cap-hint">drag to rotate · double-click to zoom · ← → or side arrows switch sample</div>
+    </div>
+
+    <a class="scroll-cue" href="#index-sec">Scroll — index &amp; overview <span>↓</span></a>
+    <div id="loader" hidden>Loading…</div>
+    <div id="error" hidden></div>
+  </section>
+
+  <!-- ============ INDEX ============ -->
+  <section id="index-sec" class="sec">
+    <h2>Index</h2>
+    <p class="sec-sub">Eighteen samples — pigment × dosage × state. Click any to load it above.</p>
+    <div id="index-grid"></div>
+  </section>
+
+  <!-- ============ OVERVIEW ============ -->
+  <section id="overview-sec" class="sec">
+    <h2>Overview</h2>
+    <p class="sec-sub">Every slip photographed together — labels mark each brick. Click to enlarge.</p>
+    <div class="ovpair">
+      <figure class="ovfig">
+        <button class="ovbtn" data-key="front" aria-label="Enlarge sleek overview">
+          <span class="ovwrap">
+            <img src="./assets/overview/front_sleek_overview.jpg" alt="All sleek (front) faces" />
+            <span class="ovlabels" data-key="front"></span>
+          </span>
+        </button>
+        <figcaption><b>Sleek faces</b> — the smooth moulded fronts</figcaption>
+      </figure>
+      <figure class="ovfig">
+        <button class="ovbtn" data-key="back" aria-label="Enlarge rustic overview">
+          <span class="ovwrap">
+            <img src="./assets/overview/back_rustic_overview.jpg" alt="All rustic (back) faces" />
+            <span class="ovlabels" data-key="back"></span>
+          </span>
+        </button>
+        <figcaption><b>Rustic faces</b> — the sawn aggregate backs</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about-sec" class="sec">
+    <h2>How to read a sample</h2>
+    <p class="sec-sub">Every label reads Pigment · Dosage · State — for example <code>R_130 · 1.5% · Wet</code>.</p>
+    <div class="about-grid">
+      <div><h3>Pigment</h3><p><b>B</b> black · <b>R_130</b> red 130 · <b>R_Y101</b> red Y101.</p></div>
+      <div><h3>Dosage</h3><p><b>0.75 / 1.5 / 3 wt%</b> — higher dosage, deeper colour.</p></div>
+      <div><h3>State</h3><p><b>Wet</b> darker &amp; saturated · <b>Dry</b> pale.</p></div>
+      <div><h3>Faces</h3><p><b>Front</b> sleek moulded · <b>back</b> rustic sawn aggregate.</p></div>
+      <div><h3>Geometry</h3><p>Exact <b>215 × 65 × 20 mm</b> cuboid, scale 1:1.</p></div>
+      <div><h3>Textures</h3><p>Rectified photographs (OpenCV homography), colour-faithful rendering.</p></div>
+    </div>
+    <footer>
+      <span class="author">Designed &amp; made by <b>Xiang ZHANG</b> · earth4Earth</span>
+      <a class="mail" href="mailto:xiangzhang.insa@gmail.com">xiangzhang.insa@gmail.com</a>
+    </footer>
+  </section>
+
+  <!-- lightbox for overview zoom -->
+  <div id="lightbox" class="overlay dark" hidden>
+    <button class="ov-close" data-close aria-label="Close">✕</button>
+    <div class="ovtabs">
+      <button id="ovt-front" class="on">Sleek — fronts</button>
+      <button id="ovt-back">Rustic — backs</button>
+    </div>
+    <div class="lbwrap">
+      <img id="ov-img" src="./assets/overview/front_sleek_overview.jpg" alt="Overview enlarged" />
+      <div class="ovlabels" id="ov-labels"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brick Slip — GLB asset viewer</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.js",
+      "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js",
+      "three/addons/loaders/GLTFLoader.js": "./vendor/GLTFLoader.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <header class="panel" id="info">
+      <h1>Brick Slip · B-3 — GLB</h1>
+      <p class="dims">215 × 65 × 20&nbsp;mm</p>
+      <p class="hint">Loads <code>assets/brick_slip.glb</code> · Drag = rotate · Scroll = zoom</p>
+    </header>
+    <div id="loader">Loading brick_slip.glb…</div>
+    <div id="error" hidden></div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+    const canvas = document.getElementById('scene');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x1b1d21);
+
+    const camera = new THREE.PerspectiveCamera(38, 1, 0.001, 100);
+    camera.position.set(0.18, 0.12, 0.28);
+
+    const controls = new OrbitControls(camera, canvas);
+    controls.enableDamping = true;
+    controls.target.set(0, 0, 0);
+    controls.minDistance = 0.05;
+    controls.maxDistance = 1.2;
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.6));
+    scene.add(new THREE.HemisphereLight(0xcfd8ff, 0x3a3326, 0.6));
+    const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(0.25, 0.4, 0.3); scene.add(key);
+    const fill = new THREE.DirectionalLight(0xffffff, 0.6); fill.position.set(-0.3, 0.2, -0.2); scene.add(fill);
+    const rim = new THREE.DirectionalLight(0xffffff, 0.8); rim.position.set(-0.1, 0.25, -0.35); scene.add(rim);
+
+    new GLTFLoader().load('./assets/brick_slip.glb', (gltf) => {
+      scene.add(gltf.scene);
+      document.getElementById('loader').hidden = true;
+    }, undefined, (err) => {
+      const e = document.getElementById('error');
+      e.hidden = false;
+      e.innerHTML = 'Failed to load GLB. Serve over a local web server (not file://).<br>' + err;
+    });
+
+    function resize() {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      if (canvas.width !== w || canvas.height !== h) {
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h; camera.updateProjectionMatrix();
+      }
+    }
+    function tick() { resize(); controls.update(); renderer.render(scene, camera); requestAnimationFrame(tick); }
+    resize(); tick();
+  </script>
+</body>
+</html>

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "B-3-Wet",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "3",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0264",
+      "front": "IMG_0265",
+      "side_front": "IMG_0266",
+      "side_back": "IMG_0267"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "B-3-Dry",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "3",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0260",
+      "front": "IMG_0261",
+      "side_front": "IMG_0262",
+      "side_back": "IMG_0263"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "B-1.5-Wet",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "1.5",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0256",
+      "front": "IMG_0257",
+      "side_front": "IMG_0258",
+      "side_back": "IMG_0259"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "B-1.5-Dry",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "1.5",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0252",
+      "front": "IMG_0253",
+      "side_front": "IMG_0254",
+      "side_back": "IMG_0255"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "B-0.75-Wet",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "0.75",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0248",
+      "front": "IMG_0249",
+      "side_front": "IMG_0250",
+      "side_back": "IMG_0251"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "B-0.75-Dry",
+    "pigment": "B",
+    "pigment_name": "Black",
+    "dosage": "0.75",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0244",
+      "front": "IMG_0245",
+      "side_front": "IMG_0246",
+      "side_back": "IMG_0247"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-3-Wet",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "3",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0240",
+      "front": "IMG_0241",
+      "side_front": "IMG_0242",
+      "side_back": "IMG_0243"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-3-Dry",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "3",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0236",
+      "front": "IMG_0237",
+      "side_front": "IMG_0238",
+      "side_back": "IMG_0239"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-1.5-Wet",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "1.5",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0232",
+      "front": "IMG_0233",
+      "side_front": "IMG_0234",
+      "side_back": "IMG_0235"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-1.5-Dry",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "1.5",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0228",
+      "front": "IMG_0229",
+      "side_front": "IMG_0230",
+      "side_back": "IMG_0231"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-0.75-Wet",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "0.75",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0224",
+      "front": "IMG_0225",
+      "side_front": "IMG_0226",
+      "side_back": "IMG_0227"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_130-0.75-Dry",
+    "pigment": "R_130",
+    "pigment_name": "Red 130",
+    "dosage": "0.75",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0220",
+      "front": "IMG_0221",
+      "side_front": "IMG_0222",
+      "side_back": "IMG_0223"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-3-Wet",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "3",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0216",
+      "front": "IMG_0217",
+      "side_front": "IMG_0218",
+      "side_back": "IMG_0219"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-3-Dry",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "3",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0212",
+      "front": "IMG_0213",
+      "side_front": "IMG_0214",
+      "side_back": "IMG_0215"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-1.5-Wet",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "1.5",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0208",
+      "front": "IMG_0209",
+      "side_front": "IMG_0210",
+      "side_back": "IMG_0211"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-1.5-Dry",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "1.5",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0204",
+      "front": "IMG_0205",
+      "side_front": "IMG_0206",
+      "side_back": "IMG_0207"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-0.75-Wet",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "0.75",
+    "state": "Wet",
+    "photos": {
+      "back": "IMG_0200",
+      "front": "IMG_0201",
+      "side_front": "IMG_0202",
+      "side_back": "IMG_0203"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  },
+  {
+    "id": "R_Y101-0.75-Dry",
+    "pigment": "R_Y101",
+    "pigment_name": "Red Y101",
+    "dosage": "0.75",
+    "state": "Dry",
+    "photos": {
+      "back": "IMG_0196",
+      "front": "IMG_0197",
+      "side_front": "IMG_0198",
+      "side_back": "IMG_0199"
+    },
+    "notes": [],
+    "textures": {
+      "front": {
+        "color": "front.jpg",
+        "normal": "front_n.png"
+      },
+      "back": {
+        "color": "back.jpg",
+        "normal": "back_n.png"
+      },
+      "edge_long": {
+        "color": "edge_long.jpg",
+        "normal": "edge_long_n.png"
+      },
+      "edge_short": {
+        "color": "edge_short.jpg",
+        "normal": "edge_short_n.png"
+      }
+    }
+  }
+]
